@@ -14,7 +14,6 @@ alias ga='git add'
 alias gr='git rebase'
 alias gcp='git cherry-pick'
 alias ghh="git log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
-alias gw="git worktree"
 
 alias gdm='git diff --merge-base'
 

@@ -1,5 +1,5 @@
 #-----------------------------------------------------------------
-# docker functions and aliases
+# docker
 #-----------------------------------------------------------------
 alias dks='docker stop $(docker ps -aq)'
 
@@ -11,32 +11,20 @@ dksh() {
 alias docker-compose='docker compose'
 
 #-----------------------------------------------------------------
-# fzf, including pick-git; https://github.com/kylebebak/pick-git
+# pick-git; https://github.com/kylebebak/pick-git
 #-----------------------------------------------------------------
-alias gbp="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function branch"
-alias gtp="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function tag"
-alias ghp="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function commit"
-alias grp="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function commit_reflog"
-alias gfp="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function file"
+alias gbp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function branch"
+alias gtp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function tag"
+alias ghp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit"
+alias grp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit_reflog"
+alias gfp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function file"
 
-alias gbpf="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function branch_file"
-alias ghpf="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function commit_file"
-alias grpf="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function commit_reflog_file"
-alias gpf="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function file_commit"
+alias gbpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function branch_file"
+alias ghpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit_file"
+alias grpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit_reflog_file"
+alias gpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function file_commit"
 
-alias gbc="pick-git --shell /bin/bash --rcfile ~/.git_aliases.zsh --function branch_compare"
-
-alias fzfm='fzf --multi --bind ctrl-a:select-all --bind ctrl-s:deselect-all'
-
-function fzfd() {
-  find $1 -type f | fzf
-}
-
-function gww() {
-  # https://git-scm.com/docs/git-worktree
-  cd "$(git rev-parse --show-toplevel)"
-  git worktree add -b $1 .worktrees/$1
-}
+alias gbc="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function branch_compare"
 
 #-----------------------------------------------------------------
 # ripgrep
@@ -53,17 +41,20 @@ alias ha='herdr session attach'
 alias hs='herdr session stop'
 
 #-----------------------------------------------------------------
+# tmux
+#-----------------------------------------------------------------
+alias tl='tmux ls'
+alias tn='tmux new -s'
+alias ta='tmux attach-session -t'
+alias tk='tmux kill-session -t'
+
+#-----------------------------------------------------------------
 # other
 #-----------------------------------------------------------------
 alias ports='lsof -nP | rg listen'
 alias process='ps -ef | fzf'
 
 alias ll='ls -alF'
-
-alias tl='tmux ls'
-alias tn='tmux new -s'
-alias ta='tmux attach-session -t'
-alias tk='tmux kill-session -t'
 
 # After creating venv in home directory with `uv venv`, we can activate it and use this as "system python"
 alias ap='source ~/.venv/bin/activate'

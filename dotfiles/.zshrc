@@ -56,7 +56,7 @@ bindkey -M emacs '^R' _fzf_history_widget_fresh
 # Smarter `cd`: `z <partial-name>` jumps to frequently used directories.
 eval "$(zoxide init zsh)"
 
-source ~/.git_aliases.zsh
+source ~/.git.zsh
 source ~/.helpers.zsh
 
 # fnm (node version manager): switches node version per directory.
