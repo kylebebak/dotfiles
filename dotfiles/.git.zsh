@@ -31,6 +31,7 @@ gco_unmerge () {
   git reset --soft "refs/gco_merge/$(git symbolic-ref --short HEAD)"
 }
 
+alias hunk='EDITOR=subl hunk'
 alias hd='hunk diff'
 hdm() {
   local base_branch="${1:-main}"

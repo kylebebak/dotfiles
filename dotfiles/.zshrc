@@ -93,7 +93,7 @@ bindkey '^[[1;5A' copy-kill-whole-line # `ctrl + up_arrow`
 # Line 1: last path segment and git info (git_prompt_info uses the theme's git:(branch) ✗ format).
 # Line 2: green arrow, red when the last command failed.
 setopt PROMPT_SUBST
-PROMPT=$'%B%F{cyan}%c%f%b $(git_prompt_info)\n%B%(?.%F{green}.%F{red})➜%f%b '
+PROMPT=$'\n%B%F{cyan}%c%f%b $(git_prompt_info)\n%B%(?.%F{green}.%F{red})➜%f%b '
 
 ####################
 # Work
