@@ -46,9 +46,6 @@ Thumbs.db
 # Docker
 docker-compose.custom*
 
-# Worktrees
-.worktrees/*
-
 # Notes
 .*.md
 

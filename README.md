@@ -1,6 +1,6 @@
 # Dotfiles
 
-My dotfiles. Most important is `.zshrc`.
+My dotfiles.
 
 ## Local
 
@@ -41,7 +41,7 @@ Work-specific stuff can go in `~/.work`. Every file in `~/.work/` is sourced, in
 
 ## ZLE
 
-ZLE is the **zsh line editor**, and [this post](http://sgeb.io/posts/2014/04/zsh-zle-custom-widgets/) explains how to get the most out of it. Used for e.g. `copy-kill-whole-line`, see `dotfiles/.zshrc`.
+ZLE is the **zsh line editor**, and [this post](http://sgeb.io/posts/2014/04/zsh-zle-custom-widgets/) explains how to use it. Used for e.g. `copy-kill-whole-line`, see `dotfiles/.zshrc`.
 
 ## To install
 
@@ -65,7 +65,6 @@ My repos are under:
 
 - https://github.com/kylebebak
 - https://github.com/fortana-co
-- https://github.com/brigada-mx
 
 ## Multiple SSH keys for GitHub
 
