@@ -93,7 +93,10 @@ bindkey '^[[1;5A' copy-kill-whole-line # `ctrl + up_arrow`
 # Line 1: last path segment and git info (git_prompt_info uses the theme's git:(branch) ✗ format).
 # Line 2: green arrow, red when the last command failed.
 setopt PROMPT_SUBST
-PROMPT=$'\n%B%F{cyan}%c%f%b $(git_prompt_info)\n%B%(?.%F{green}.%F{red})➜%f%b '
+autoload -Uz add-zsh-hook
+blank_line() { print }
+add-zsh-hook precmd blank_line # blank line here, not in PROMPT, so e.g. kubie's prefix doesn't replace it
+PROMPT=$'%B%F{cyan}%c%f%b $(git_prompt_info)\n%B%(?.%F{green}.%F{red})➜%f%b '
 
 ####################
 # Work

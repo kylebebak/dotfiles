@@ -13,18 +13,19 @@ alias docker-compose='docker compose'
 #-----------------------------------------------------------------
 # pick-git; https://github.com/kylebebak/pick-git
 #-----------------------------------------------------------------
-alias gbp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function branch"
-alias gtp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function tag"
-alias ghp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit"
-alias grp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit_reflog"
-alias gfp="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function file"
+# Use /bin/bash, not /bin/zsh, because zsh doesn't support --rcfile
+alias gbp="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function branch"
+alias gtp="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function tag"
+alias ghp="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function commit"
+alias grp="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function commit_reflog"
+alias gfp="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function file"
 
-alias gbpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function branch_file"
-alias ghpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit_file"
-alias grpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function commit_reflog_file"
-alias gpf="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function file_commit"
+alias gbpf="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function branch_file"
+alias ghpf="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function commit_file"
+alias grpf="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function commit_reflog_file"
+alias gpf="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function file_commit"
 
-alias gbc="pick-git --shell /bin/zsh --rcfile ~/.git.zsh --function branch_compare"
+alias gbc="pick-git --shell /bin/bash --rcfile ~/.git.zsh --function branch_compare"
 
 #-----------------------------------------------------------------
 # ripgrep
