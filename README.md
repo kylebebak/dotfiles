@@ -96,5 +96,13 @@ Remove it from quarantined apps: `xattr -d com.apple.quarantine /Applications/mp
 ```sh
 fnm install <version>
 fnm default <version>
-npm install -g oxlint  # Installed under ${HOME}/.local/share/fnm/aliases/default/bin
+npm install -g oxlint
+```
+
+`fnm`'s `npm` installs things under `${HOME}/.local/share/fnm/aliases/default/bin`. The path should be in `dotfiles/.zprofile`, so it's picked up by all login shells, including GUI apps launched from a login shell, like Sublime.
+
+If we want to use `nvm` instead, here's the path:
+
+```sh
+[[ -r ~/.nvm/alias/default ]] && PATH="$HOME/.nvm/versions/node/v$(<~/.nvm/alias/default)/bin:$PATH"
 ```
